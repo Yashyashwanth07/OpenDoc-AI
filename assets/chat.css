@@ -1,0 +1,23 @@
+.stMainBlockContainer {
+    max-width: 54rem;
+    padding-top: clamp(2rem, 6vh, 5rem);
+}
+.st-key-welcome {
+    text-align: center;
+    padding: clamp(1rem, 12vh, 8rem) 0 2rem;
+}
+.st-key-welcome h1 {
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    letter-spacing: -0.045em;
+}
+[data-testid="stChatMessage"] {
+    border-radius: 1rem;
+}
+[data-testid="stChatMessage"] pre {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-family: inherit;
+}
+[data-testid="stChatInput"] {
+    border-radius: 1rem;
+}

@@ -191,21 +191,32 @@ def test_initial_streamlit_and_chat_flow(monkeypatch):
     app_path = str(Path(__file__).parents[1] / "app.py")
     page = AppTest.from_file(app_path, default_timeout=45).run()
     assert not page.exception and page.title[0].value == "OpenDoc AI"
-    next(button for button in page.button if button.label == "Load sample documents").click().run()
+    next(button for button in page.button if button.label == "Try sample documents").click().run()
     assert not page.exception
-    page.selectbox[0].set_value("Offline excerpts").run()
+    assert not page.selectbox and not page.text_input and not page.radio
     page.chat_input[0].set_value("What are Aurora station's winter operating hours?").run()
     assert not page.exception
     assert len(page.session_state.history) == 1
     assert "08:00" in page.session_state.history[0]["answer"]
     second = AppTest.from_file(app_path, default_timeout=45).run()
     assert not second.session_state.history and second.session_state.index is None
-    page.radio[0].set_value("Evaluation").run()
-    assert not page.exception
-    page.radio[0].set_value("Chat").run()
-    first_id = page.session_state.documents[0][0].document
-    page.multiselect[0].set_value([first_id]).run()
-    next(button for button in page.button if button.label == "Remove and rebuild").click().run()
+    assert page.expander[0].label == "Sources"
+    next(button for button in page.button if button.label == "Remove").click().run()
     assert not page.exception
     assert not page.session_state.history and len(page.session_state.documents) == 2
 
+
+def test_uploads_are_prepared_automatically_once(monkeypatch):
+    import app
+
+    class Upload(io.BytesIO):
+        name = "notes.txt"
+
+    state = SimpleNamespace(get=lambda key, default: getattr(state, key, default))
+    processed = []
+    monkeypatch.setattr(app.st, "session_state", state)
+    monkeypatch.setattr(app, "handle_batch", processed.extend)
+    upload = Upload(b"Test document")
+    app.sync_uploads([upload, upload])
+    app.sync_uploads([upload])
+    assert processed == [("notes.txt", b"Test document")]

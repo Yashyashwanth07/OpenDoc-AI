@@ -18,7 +18,7 @@ print(answer.text)
 
 `ingest` raises `InputError` with a safe message. `RAG.ask` accepts optional earlier questions and a completed-claim callback. The answer exposes the final claims, retrieval set, strategy, attempts, timing and usage. Model failures raise `ServiceError`. Inject an encoder, reranker and generator for tests.
 
-Runtime options are read from `.env` or environment variables under `OPENDOC_`. The Groq key can also be a Streamlit secret. A user-supplied key takes precedence for that session.
+Runtime options are read from `.env` or environment variables under `OPENDOC_`. The Groq key can also be a Streamlit secret. Only the operator configures the key.
 
 | Setting | Default and use |
 | --- | --- |

@@ -21,7 +21,7 @@ if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 
 On Linux/macOS, use `python3.12 -m venv .venv` and `.venv/bin/python`. The supplied Linux CPU wheel targets x86-64. On Linux ARM, install the equivalent official PyTorch CPU build for your platform first. The first indexing operation downloads pinned Hugging Face model weights. Set `HF_HUB_OFFLINE=1` once the model cache is populated if you need offline startup.
 
-Open the Streamlit URL shown in the terminal, choose **Load sample documents** and try:
+Open the Streamlit URL shown in the terminal, choose **Try sample documents** and try:
 
 - What are Aurora station's winter operating hours?
 - Compare the winter desk reservation lead times at Aurora and Boreal.
@@ -29,7 +29,7 @@ Open the Streamlit URL shown in the terminal, choose **Load sample documents** a
 - What are Boreal station's winter operating hours? Follow up with “And what about its desk reservation lead time?”
 - What is the manager's email address at Aurora station?
 
-Offline mode returns the supporting passages. For synthesized answers, set `GROQ_API_KEY` in the ignored `.env`, set it in Streamlit Secrets, or use the sidebar password field. Use a Groq Free organization. [Configuration reference](docs/configuration.md)
+Files are prepared automatically when attached. The app uses Groq automatically when the operator configures `GROQ_API_KEY` in the ignored `.env` or Streamlit Secrets. Without a configured provider, the app returns supporting passages. Visitors can use the app without supplying credentials. [Configuration reference](docs/configuration.md)
 
 ## System and workflow
 
@@ -88,7 +88,7 @@ Python 3.12, Streamlit and Pydantic provide the application layer. LangChain mes
 .\.venv\Scripts\python.exe -m benchmarks.run
 ```
 
-The CLI scores all three architectures on the same annotated cases, exports CSV and JSON, and feeds the Evaluation tab. Offline runs use real retrieval and verbatim extraction with zero generation API calls. Install `requirements-eval.txt` and add `--ragas` to opt in to Groq judge calls. Add `--groq` to benchmark hosted generation. Hosted flags consume quota and pace rows. Judge calls can still hit the token ceiling because each metric can issue multiple calls.
+The CLI scores all three architectures on the same annotated cases, exports CSV and JSON, for the standalone dashboard (`python -m streamlit run evaluation_app.py`). Offline runs use real retrieval and verbatim extraction with zero generation API calls. Install `requirements-eval.txt` and add `--ragas` to opt in to Groq judge calls. Add `--groq` to benchmark hosted generation. Hosted flags consume quota and pace rows. Judge calls can still hit the token ceiling because each metric can issue multiple calls.
 
 Evidence labels drive Precision@5, Recall@5, MRR, ranked context precision and context recall. Reference facts drive phrase coverage. Lexical answer relevancy and excerpt integrity are reference-free. RAGAS measures faithfulness and factual correctness with an LLM judge. Latency is measured locally, provider token data is recorded when available, and the request counter measures generation calls. [Evaluation report and limitations](docs/evaluation.md)
 

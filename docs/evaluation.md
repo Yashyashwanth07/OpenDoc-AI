@@ -36,5 +36,5 @@ The unsupported-claim proxy measures citation agreement with the annotated evide
 .\.venv\Scripts\python.exe -m benchmarks.run --groq --ragas --output benchmarks/hosted-results
 ```
 
-The dashboard reads `benchmarks/results/metrics.json`. Enable hosted judging only when you want to send the benchmark cases and chosen evidence to Groq. Scores are sensitive to prompt, judge capabilities and the small reference set. Judge request failures are recorded per row.
+The standalone dashboard (`python -m streamlit run evaluation_app.py`) reads `benchmarks/results/metrics.json`. Enable hosted judging only when you want to send the benchmark cases and chosen evidence to Groq. Scores are sensitive to prompt, judge capabilities and the small reference set. Judge request failures are recorded per row.
 
