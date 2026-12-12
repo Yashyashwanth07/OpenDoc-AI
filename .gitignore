@@ -17,6 +17,7 @@ __pycache__/
 .pytest_cache/
 .coverage
 htmlcov/
+benchmarks/hosted-results/
 
 # IDE settings
 .vscode/

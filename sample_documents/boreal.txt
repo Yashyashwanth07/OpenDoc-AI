@@ -1,0 +1,8 @@
+# Boreal field station
+Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival.
+
+# Internet and backup power
+Boreal's fiber connection provides 100 Mbps. Its backup battery supports essential equipment for two hours during an outage.
+
+# Access
+Visitors check in with the duty coordinator and receive a temporary access badge.

@@ -1,0 +1,10 @@
+[
+  {"id":"hours","question":"What are Aurora station's winter operating hours?","answer":"08:00 to 16:00 UTC, Monday through Friday.","evidence":[["aurora.txt","08:00 to 16:00 UTC, Monday through Friday"]],"facts":["08:00","16:00","Monday through Friday"]},
+  {"id":"concept","question":"Explain how Boreal maintains essential equipment during a power outage.","answer":"Its backup battery powers essential equipment for two hours.","evidence":[["boreal.txt","backup battery supports essential equipment for two hours"]],"facts":["battery","two hours"]},
+  {"id":"compare","question":"Compare the winter desk reservation lead times at Aurora and Boreal.","answer":"Aurora requires 48 hours and Boreal requires 24 hours.","evidence":[["aurora.txt","48 hours before arrival"],["boreal.txt","24 hours before arrival"]],"facts":["48 hours","24 hours"]},
+  {"id":"complex","question":"What is Aurora's satellite internet speed and when is its drinking water delivered?","answer":"50 Mbps and every Tuesday.","evidence":[["aurora.txt","50 Mbps satellite internet"],["aurora.txt","Drinking water is delivered every Tuesday"]],"facts":["50 Mbps","Tuesday"]},
+  {"id":"followup","previous":["What are Boreal station's winter operating hours?"],"question":"And what about its desk reservation lead time?","answer":"At least 24 hours before arrival.","evidence":[["boreal.txt","24 hours before arrival"]],"facts":["24 hours"]},
+  {"id":"table","question":"What is the capacity of the Harbor to Boreal route?","answer":"8.","evidence":[["travel.csv","Route: Harbor to Boreal | Departure UTC: 09:15 | Capacity: 8"]],"facts":["8"]},
+  {"id":"missing","question":"Which painter won the 1931 lunar sculpture prize?","answer":null,"evidence":[],"facts":[]},
+  {"id":"near-miss","question":"What is the manager's email address at Aurora station?","answer":null,"evidence":[],"facts":[]}
+]

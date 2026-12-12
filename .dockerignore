@@ -1,0 +1,15 @@
+.git
+.venv
+.env*
+.streamlit/secrets.toml
+__pycache__
+**/__pycache__
+*.log
+.pytest_cache
+uploads
+temp
+vector_store
+benchmarks/hosted-results
+.agents
+.codex
+.aws

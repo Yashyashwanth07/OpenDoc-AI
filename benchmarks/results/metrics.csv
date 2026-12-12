@@ -1,0 +1,123 @@
+case,architecture,strategy,attempts,answer,end_to_end_ms,precision_at_k,recall_at_k,mrr,context_precision,context_recall,retrieval_similarity,answer_relevancy_proxy,answer_question_cosine,reference_fact_coverage,citation_accuracy,unsupported_claim_rate,abstention_accuracy,ragas_faithfulness,ragas_answer_correctness,retrieval_ms,generation_ms,token_usage,api_requests,judge_status
+hours,baseline,Semantic,1,"Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [1]
+
+The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [2]
+
+Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [3]",41.173500001605134,0.2,1.0,1.0,1.0,1.0,0.5266882121562958,1.0,0.7858021259307861,1.0,1.0,0.6666666666666666,1,,,40.977100001327926,0.16279999908874743,0,0,disabled
+hours,hybrid,Hybrid,1,"Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [1]
+
+Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [2]
+
+The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [3]",75.60229999944568,0.2,1.0,1.0,1.0,1.0,0.5266882121562958,1.0,0.7907165884971619,1.0,1.0,0.6666666666666666,1,,,75.47279999926104,0.09339999814983457,0,0,disabled
+hours,adaptive,Factual,1,"Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [1]
+
+Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [2]
+
+The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [3]",73.68470000074012,0.2,1.0,1.0,1.0,1.0,0.559208445250988,1.0,0.7907165884971619,1.0,1.0,0.6666666666666666,1,,,73.56369999979506,0.09249999857274815,0,0,disabled
+concept,baseline,Semantic,1,"Boreal's fiber connection provides 100 Mbps. Its backup battery supports essential equipment for two hours during an outage. [1]
+
+Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [2]
+
+The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [3]",40.52790000059758,0.2,1.0,1.0,1.0,1.0,0.36570668816566465,0.625,0.5932617783546448,1.0,1.0,0.6666666666666666,1,,,40.403800001513446,0.0959999997576233,0,0,disabled
+concept,hybrid,Hybrid,1,"Boreal's fiber connection provides 100 Mbps. Its backup battery supports essential equipment for two hours during an outage. [1]
+
+The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [2]
+
+Visitors check in with the duty coordinator and receive a temporary access badge. [3]",72.72939999893424,0.2,1.0,1.0,1.0,1.0,0.36570668816566465,0.625,0.5943692922592163,1.0,1.0,0.6666666666666666,1,,,72.61170000128914,0.08729999899514951,0,0,disabled
+concept,adaptive,Conceptual,1,"Boreal's fiber connection provides 100 Mbps. Its backup battery supports essential equipment for two hours during an outage. [1]
+
+The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [2]
+
+Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [3]",78.94200000009732,0.2,1.0,1.0,1.0,1.0,0.43343987067540485,0.625,0.5967399477958679,1.0,1.0,0.6666666666666666,1,,,78.82319999771426,0.09240000144927762,0,0,disabled
+compare,baseline,Semantic,1,"Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [1]
+
+Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [2]
+
+Row 2 | Route: Harbor to Aurora | Departure UTC: 07:30 | Capacity: 12
+Row 3 | Route: Harbor to Boreal | Departure UTC: 09:15 | Capacity: 8
+Row 4 | Route: Boreal to Harbor | Departure UTC: 17:30 | Capacity: 8 [3]",36.603399999876274,0.4,1.0,1.0,1.0,1.0,0.44377707242965697,0.5714285714285714,0.6841627359390259,1.0,1.0,0.3333333333333333,1,,,36.49120000045514,0.0867000017024111,0,0,disabled
+compare,hybrid,Hybrid,1,"Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [1]
+
+Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [2]
+
+Row 2 | Route: Harbor to Aurora | Departure UTC: 07:30 | Capacity: 12
+Row 3 | Route: Harbor to Boreal | Departure UTC: 09:15 | Capacity: 8
+Row 4 | Route: Boreal to Harbor | Departure UTC: 17:30 | Capacity: 8 [3]",76.13789999959408,0.4,1.0,1.0,1.0,1.0,0.44377707242965697,0.5714285714285714,0.6841627359390259,1.0,1.0,0.3333333333333333,1,,,76.02989999941201,0.08030000026337802,0,0,disabled
+compare,adaptive,Comparison,1,"Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [1]
+
+Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [2]",120.97329999960493,0.4,1.0,1.0,1.0,1.0,0.5529852211475372,0.5714285714285714,0.6737409830093384,1.0,1.0,0.0,1,,,120.86229999840725,0.08259999958681874,0,0,disabled
+complex,baseline,Semantic,1,"The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [1]
+
+Drinking water is delivered every Tuesday. Visitors should use the labeled potable water taps. [2]
+
+Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [3]",37.969799999700626,0.4,1.0,1.0,1.0,1.0,0.4286010444164276,0.875,0.62192702293396,1.0,1.0,0.3333333333333333,1,,,37.85500000230968,0.08739999975659885,0,0,disabled
+complex,hybrid,Hybrid,1,"Drinking water is delivered every Tuesday. Visitors should use the labeled potable water taps. [1]
+
+The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [2]
+
+Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [3]",75.33260000127484,0.4,1.0,1.0,1.0,1.0,0.4286010444164276,0.875,0.607514500617981,1.0,1.0,0.3333333333333333,1,,,75.22750000134693,0.07490000280085951,0,0,disabled
+complex,adaptive,Complex,1,"The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [1]
+
+Drinking water is delivered every Tuesday. Visitors should use the labeled potable water taps. [2]
+
+Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [3]",131.48659999933443,0.4,1.0,1.0,1.0,1.0,0.44865850210189817,0.875,0.62192702293396,1.0,1.0,0.3333333333333333,1,,,131.36490000033518,0.09370000043418258,0,0,disabled
+followup,baseline,Semantic,1,"Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [1]
+
+Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [2]
+
+Row 2 | Route: Harbor to Aurora | Departure UTC: 07:30 | Capacity: 12
+Row 3 | Route: Harbor to Boreal | Departure UTC: 09:15 | Capacity: 8
+Row 4 | Route: Boreal to Harbor | Departure UTC: 17:30 | Capacity: 8 [3]",33.723700002155965,0.2,1.0,1.0,1.0,1.0,0.2454945832490921,0.25,0.39612653851509094,1.0,1.0,0.6666666666666666,1,,,33.60899999825051,0.085299998318078,0,0,disabled
+followup,hybrid,Hybrid,1,"Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [1]
+
+Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [2]
+
+The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [3]",72.49890000093728,0.2,1.0,0.5,0.5,1.0,0.23822346925735474,0.25,0.37854549288749695,1.0,1.0,0.6666666666666666,1,,,72.38080000024638,0.08879999950295314,0,0,disabled
+followup,adaptive,Factual · conversation rewrite,1,"Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [1]
+
+Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [2]
+
+Boreal's fiber connection provides 100 Mbps. Its backup battery supports essential equipment for two hours during an outage. [3]",100.99040000204695,0.2,1.0,1.0,1.0,1.0,0.4625152826309204,0.25,0.3929045498371124,1.0,1.0,0.6666666666666666,1,,,100.87890000068,0.08480000178678893,0,0,disabled
+table,baseline,Semantic,1,"Row 2 | Route: Harbor to Aurora | Departure UTC: 07:30 | Capacity: 12
+Row 3 | Route: Harbor to Boreal | Departure UTC: 09:15 | Capacity: 8
+Row 4 | Route: Boreal to Harbor | Departure UTC: 17:30 | Capacity: 8 [1]
+
+Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [2]
+
+Boreal's fiber connection provides 100 Mbps. Its backup battery supports essential equipment for two hours during an outage. [3]",40.0182000012137,0.2,1.0,1.0,1.0,1.0,0.2827716439962387,1.0,0.554058313369751,1.0,1.0,0.6666666666666666,1,,,39.905400000861846,0.08510000043315813,0,0,disabled
+table,hybrid,Hybrid,1,"Row 2 | Route: Harbor to Aurora | Departure UTC: 07:30 | Capacity: 12
+Row 3 | Route: Harbor to Boreal | Departure UTC: 09:15 | Capacity: 8
+Row 4 | Route: Boreal to Harbor | Departure UTC: 17:30 | Capacity: 8 [1]
+
+Boreal's fiber connection provides 100 Mbps. Its backup battery supports essential equipment for two hours during an outage. [2]
+
+Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [3]",75.60849999936181,0.2,1.0,1.0,1.0,1.0,0.2827716439962387,1.0,0.5510013699531555,1.0,1.0,0.6666666666666666,1,,,75.49020000078599,0.09090000094147399,0,0,disabled
+table,adaptive,Factual,1,"Row 2 | Route: Harbor to Aurora | Departure UTC: 07:30 | Capacity: 12
+Row 3 | Route: Harbor to Boreal | Departure UTC: 09:15 | Capacity: 8
+Row 4 | Route: Boreal to Harbor | Departure UTC: 17:30 | Capacity: 8 [1]
+
+Boreal's fiber connection provides 100 Mbps. Its backup battery supports essential equipment for two hours during an outage. [2]
+
+Boreal station's winter operating hours are 10:00 to 18:00 UTC, Tuesday through Saturday. Winter visitors must reserve a desk at least 24 hours before arrival. [3]",79.07830000112881,0.2,1.0,1.0,1.0,1.0,0.35086463888486225,1.0,0.5510013699531555,1.0,1.0,0.6666666666666666,1,,,78.98600000044098,0.07049999840091914,0,0,disabled
+missing,baseline,Semantic,1,"Visitors check in with the duty coordinator and receive a temporary access badge. [1]
+
+The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [2]
+
+Drinking water is delivered every Tuesday. Visitors should use the labeled potable water taps. [3]",33.75830000004498,,,,,,-0.06815540939569473,0.0,-0.027762379497289658,,1.0,1.0,0,,,33.66789999927278,0.0686999992467463,0,0,disabled
+missing,hybrid,Hybrid,1,"Visitors check in with the duty coordinator and receive a temporary access badge. [1]
+
+The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [2]
+
+Drinking water is delivered every Tuesday. Visitors should use the labeled potable water taps. [3]",67.29359999735607,,,,,,-0.06861660182476044,0.0,-0.027762379497289658,,1.0,1.0,0,,,67.17740000021877,0.08929999967222102,0,0,disabled
+missing,adaptive,Factual,2,I could not find enough supporting evidence in the indexed documents.,123.69750000289059,,,,,,,,,,,,1,,,123.65010000212351,0.018200000340584666,0,0,disabled
+near-miss,baseline,Semantic,1,"Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [1]
+
+The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [2]
+
+Drinking water is delivered every Tuesday. Visitors should use the labeled potable water taps. [3]",38.47230000246782,,,,,,0.35079028606414797,0.5,0.47310569882392883,,1.0,1.0,0,,,38.364500000170665,0.08549999984097667,0,0,disabled
+near-miss,hybrid,Hybrid,1,"The station has a nominal 50 Mbps satellite internet connection. Its battery bank supports essential equipment for six hours during an outage. [1]
+
+Aurora station's winter operating hours are 08:00 to 16:00 UTC, Monday through Friday. Winter visitors must reserve a desk at least 48 hours before arrival. [2]
+
+Drinking water is delivered every Tuesday. Visitors should use the labeled potable water taps. [3]",80.37049999984447,,,,,,0.34994624853134154,0.5,0.4836217164993286,,1.0,1.0,0,,,80.27360000050976,0.07360000017797574,0,0,disabled
+near-miss,adaptive,Factual,2,I could not find enough supporting evidence in the indexed documents.,144.89319999847794,,,,,,0.38849978645642597,,,,,,1,,,144.84620000075665,0.017899998056236655,0,0,disabled
